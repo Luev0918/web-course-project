@@ -1,0 +1,1 @@
+{"root":["./uno.config.ts","./vite.config.ts","./config/unocss.ts","./src/app.vue","./src/sfcbutton.vue","./src/tsxbutton.tsx","./src/entry.ts","./src/index.ts","./src/main.ts","./src/button/index.tsx","./src/components/helloworld.vue"],"version":"5.8.3"}
